@@ -1,0 +1,9 @@
+sensor:
+  - platform: bmp3xx_spi
+    cs_pin: ${cs_pin}
+    temperature:
+      name: BMP Temperature
+      oversampling: 16x
+    pressure:
+      name: BMP Pressure
+    iir_filter: 2X
